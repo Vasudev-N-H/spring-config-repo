@@ -1,0 +1,6 @@
+server:
+  port: 8081
+
+app:
+  name: Demo Application
+  message: Hello from GitHub Config Server
